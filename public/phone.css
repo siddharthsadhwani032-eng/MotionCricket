@@ -1,0 +1,168 @@
+/* MOTION CRICKET 3D — Mobile Motion Controller Theme */
+* { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+body {
+  background: radial-gradient(circle at top, #0f2557, #050814 68%);
+  color: #f8fafc;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  padding: 16px;
+}
+
+.hidden { display: none !important; }
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.brand { font-weight: 900; letter-spacing: 0.08em; font-size: 1rem; color: #38bdf8; }
+.credit {
+  font-size: 0.62rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: #fff;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.9);
+  margin-bottom: 10px;
+  text-align: right;
+}
+
+.pills { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 12px; }
+.pill {
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: rgba(148, 163, 184, 0.2);
+  color: #e2e8f0;
+}
+.pill-ok { background: rgba(34, 197, 94, 0.22); color: #86efac; }
+.pill-warn { background: rgba(244, 63, 94, 0.24); color: #fda4af; }
+.pill-info { background: rgba(56, 189, 248, 0.22); color: #7dd3fc; }
+
+.card {
+  background: rgba(10, 19, 44, 0.88);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+}
+
+.error-box {
+  background: rgba(225, 29, 72, 0.22);
+  border: 1px solid rgba(244, 63, 94, 0.6);
+  color: #fecdd3;
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.84rem;
+  margin-bottom: 12px;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  background: #060d21;
+  color: #facc15;
+  font-size: 1.4rem;
+  font-weight: 900;
+  letter-spacing: 0.25em;
+  text-align: center;
+  text-transform: uppercase;
+  margin: 10px 0;
+}
+
+.btn {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 0.96rem;
+  font-weight: 800;
+  cursor: pointer;
+  color: #030712;
+  background: linear-gradient(135deg, #0284c7, #38bdf8);
+  margin-top: 8px;
+}
+.btn-secondary { background: rgba(30, 41, 59, 0.9); color: #e2e8f0; border: 1px solid rgba(148, 163, 184, 0.3); }
+
+.bat-preview-wrap {
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 8px 0;
+}
+.bat-preview {
+  width: 28px;
+  height: 92px;
+  background: linear-gradient(180deg, #0f172a 0 28%, #0284c7 28% 36%, #e7c98f 36% 100%);
+  border-radius: 6px 6px 10px 10px;
+  border: 2px solid #38bdf8;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+  transition: transform 0.05s linear;
+}
+
+.meter {
+  width: 100%;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  margin: 6px 0;
+}
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #22c55e, #facc15, #ef4444);
+  transition: width 0.08s linear;
+}
+
+.stats-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.mini-box {
+  background: rgba(6, 13, 33, 0.8);
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+}
+.mini-box span { display: block; font-size: 0.68rem; color: #94a3b8; }
+.mini-box strong { font-size: 0.96rem; color: #fff; }
+
+.toggle-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; }
+.toggle-btn {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  background: rgba(15, 23, 42, 0.7);
+  color: #cbd5e1;
+  font-weight: 700;
+}
+.toggle-btn.active { border-color: #38bdf8; background: rgba(14, 165, 233, 0.25); color: #fff; }
+
+.touch-pad {
+  height: 150px;
+  border-radius: 14px;
+  border: 2px dashed rgba(56, 189, 248, 0.45);
+  background: rgba(6, 13, 33, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 0.86rem;
+  touch-action: none;
+  margin-top: 8px;
+}
+.quick-shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-top: 10px; }
+.quick-shots button {
+  padding: 10px 6px;
+  border-radius: 10px;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  background: rgba(15, 28, 61, 0.9);
+  color: #f8fafc;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
